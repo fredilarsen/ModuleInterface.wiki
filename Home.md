@@ -14,6 +14,7 @@ Some features currently on the drawing board:
 - (Done) New database scheme with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
 - (Done) Avoid keeping variable names (settings, inputs, outputs) in RAM, and also support having the contracts in program memory only to save more RAM
 - "Broadcast" events so that modules can subscribe to a topic instead of outputs from multiple modules
+- Test InfluxDb (MIT license) as an alternative for storage of historical values for large setups.
 
 It is also intended to include a whole working setup as an example:
 - A couple of basic modules with settings, inputs and outputs
