@@ -13,7 +13,7 @@ Some features currently on the drawing board:
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
 - (Done) New database scheme with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
 - (Done) Avoid keeping variable names (settings, inputs, outputs) in RAM, and also support having the contracts in program memory only to save more RAM
-- "Broadcast" events so that modules can subscribe to a topic instead of outputs from multiple modules
+- "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules
 - Test InfluxDb (MIT license) as an alternative for storage of historical values for large setups.
 
 It is also intended to include a whole working setup as an example:
