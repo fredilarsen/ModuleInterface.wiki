@@ -7,7 +7,7 @@ The ModuleInterface library currently transfers:
 
 And it has a proposed database scheme and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
 
-It also include a whole working setup as an example:
+It also includes a whole working setup as an example:
 - A couple of basic modules with settings, inputs and outputs
 - A master transferring values between the modules and talking to a web server
 - A MariaDb/MySQL database
