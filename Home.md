@@ -17,7 +17,7 @@ It also includes a whole working setup as an example:
 # Plans
 Some features currently on the drawing board:
 
-- Test compatibility with ESP8266, Linux + Raspberry PI, Windows and other architectures.
+- Verify compatibility with Linux + Raspberry PI, Windows.
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
