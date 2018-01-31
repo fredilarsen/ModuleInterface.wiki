@@ -13,18 +13,19 @@ It also includes a whole working setup as an example:
 - A master transferring values between the modules and talking to a web server
 - A MariaDb/MySQL database
 - An Apache web server
-- A simple web page showing live values in plots and tables, and letting the user configure the modules in a table
+- A dynamic and responsive web page showing live values in plots and tables, letting the user configure the modules in a table. This can a good starting point for your own setup.
 
 # Plans
 Some features currently on the drawing board:
 
-- Verify compatibility with Linux + Raspberry PI, Windows.
+- Check that Linux compatibility also covers Raspberry PI.
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Test InfluxDb (MIT license) as an alternative for storage of historical values for large setups.
 
 ## Recently completed features
 
+- Added support for Linux and Windows. Master can now be run on the web server computer itself if needed.
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
 - Added WebPage example with instructions, Arduino sketches, database schema, web page files.
 - New database scheme with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
