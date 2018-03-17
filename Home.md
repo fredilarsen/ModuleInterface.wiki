@@ -6,7 +6,7 @@ The ModuleInterface library currently transfers:
 - Locally modified settings from modules to web server (reverse direction)
 - Event-triggered immediate measurement(s) between modules in addition to at regular intervals
 
-And it has a proposed database scheme and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
+And it has a SQL database schema and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
 
 It also includes a whole working setup as an example:
 - A couple of basic modules with settings, inputs and outputs
@@ -28,5 +28,5 @@ Some features currently on the drawing board:
 - Added support for Linux and Windows. Master can now be run on the web server computer itself if needed.
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
 - Added WebPage example with instructions, Arduino sketches, database schema, web page files.
-- New database scheme with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
+- New database schema with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
 - Avoid keeping variable names (settings, inputs, outputs) in RAM, and also support having the contracts in program memory only to save more RAM.
