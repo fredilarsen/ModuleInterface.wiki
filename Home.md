@@ -25,6 +25,8 @@ Some features currently on the drawing board:
 
 ## Recently completed features
 
+- Added a generic master example for Windows/Linux, using UDP to communicate with groups of devices. All configuration is retrieved from the web server at startup, meaning that the master will not have to be recompiled when adding/removing devices from the setup.
+- Added support for PJON network mode, having devices on multiple buses with different bus ids.
 - Added support for Linux and Windows. Master can now be run on the web server computer itself if needed.
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
 - Added WebPage example with instructions, Arduino sketches, database schema, web page files.
