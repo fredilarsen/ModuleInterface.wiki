@@ -25,10 +25,10 @@ Some features currently on the drawing board:
 
 ## Recently completed features
 
-- Added a generic master for Windows/Linux, using UDP to communicate with groups of devices. All configuration is retrieved from the web server at startup, meaning that the master will not have to be recompiled when adding/removing devices from the setup.
-- Added support for PJON network mode, having devices on multiple buses with different bus ids.
-- Added support for Linux and Windows. Master can now be run on the web server computer itself if needed.
+- A generic master for Windows/Linux, using UDP to communicate with groups of devices. All configuration is retrieved from the web server at startup, meaning that the master will not have to be recompiled when adding/removing devices from the setup.
+- Support for PJON network mode, having devices on multiple buses with different bus ids.
+- Support for Linux and Windows. Master can now be run on the web server computer itself if needed.
 - Support for two-way synchronization of settings for modules that have a local user interface like a LCD display and buttons, joystick or rotary encoder. In this way, configuration changes performed on a physical module will show up in the web pages and vica versa.
-- Added WebPage example with instructions, Arduino sketches, database schema, web page files.
+- WebPage example with instructions, Arduino sketches, database schema, web page files.
 - New database schema with a current-value table and transfer from this to the time-series table. This will allow only a subset of measurements to be logged versus time, while the current value for all will always be available in the first table. It will also make it smoother with larger setups where multiple ModuleInterface masters use the same database.
 - Avoid keeping variable names (settings, inputs, outputs) in RAM, and also support having the contracts in program memory only to save more RAM.
