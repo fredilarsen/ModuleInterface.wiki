@@ -21,7 +21,7 @@ Some features currently on the drawing board:
 - Check that Linux compatibility also covers Raspberry PI.
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
-- Test InfluxDb (MIT license) as an alternative for storage of historical values for large setups.
+- Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
 
 ## Recently completed features
 
