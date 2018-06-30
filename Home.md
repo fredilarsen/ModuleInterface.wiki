@@ -5,15 +5,16 @@ The ModuleInterface library currently transfers:
 - Settings from web server to modules
 - Locally modified settings from modules to web server (reverse direction)
 - Event-triggered immediate measurement(s) between modules in addition to at regular intervals
+- Rough clock synchronization from web server to master to modules
 
-And it has a SQL database schema and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
+It has a SQL database schema and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
 
 It also includes a whole working setup as an example:
 - A couple of basic modules with settings, inputs and outputs
 - A master transferring values between the modules and talking to a web server
 - A MariaDb/MySQL database
 - An Apache web server
-- A dynamic and responsive web page showing live values in plots and tables, letting the user configure the modules in a table. This can a good starting point for your own setup.
+- A dynamic and responsive web page showing live values in plots and tables, letting the user configure the modules in a table. This can be a good starting point for your own setup.
 
 # Plans
 Some features currently on the drawing board:
