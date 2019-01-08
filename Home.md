@@ -19,6 +19,7 @@ It also includes a whole working setup as an example:
 # Plans
 Some features currently on the drawing board:
 
+- Make the GenericModuleMasterHttp more dynamic by letting it pick up changes without having to be restarted.
 - Check that Linux compatibility also covers Raspberry PI.
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
@@ -26,6 +27,11 @@ Some features currently on the drawing board:
 
 ## Recently completed features
 
+- Added a collection of predefined metrics from master and modules to analyze/verify the data flow.
+- Added an example list with descriptions.
+- Added a protocol description document.
+- Added a ModuleInterface based PJON switch (router / media converter) that reports status and traffic statistics.
+- ESP32 support added, examples using the PJON LocalUDP strategy over WiFi.
 - A generic master for Windows/Linux, using UDP to communicate with groups of devices. All configuration is retrieved from the web server at startup, meaning that the master will not have to be recompiled when adding/removing devices from the setup.
 - Support for PJON network mode, having devices on multiple buses with different bus ids.
 - Support for Linux and Windows. Master can now be run on the web server computer itself if needed.
