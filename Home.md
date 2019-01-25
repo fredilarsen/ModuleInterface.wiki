@@ -28,7 +28,7 @@ Some features currently on the drawing board:
 ## Recently completed features
 
 - Added a collection of predefined metrics from master and modules to analyze/verify the data flow.
-- Added an example list with descriptions.
+- Added a list of examples, with descriptions.
 - Added a protocol description document.
 - Added a ModuleInterface based PJON switch (router / media converter) that reports status and traffic statistics.
 - ESP32 support added, examples using the PJON LocalUDP strategy over WiFi.
