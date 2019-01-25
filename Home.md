@@ -31,7 +31,7 @@ Some features currently on the drawing board:
 - Added a list of examples, with descriptions.
 - Added a protocol description document.
 - Added a ModuleInterface based PJON switch (router / media converter) that reports status and traffic statistics.
-- ESP32 support added, examples using the PJON LocalUDP strategy over WiFi.
+- ESP32 support added, examples using the PJON DualUDP strategy over WiFi.
 - A generic master for Windows/Linux, using UDP to communicate with groups of devices. All configuration is retrieved from the web server at startup, meaning that the master will not have to be recompiled when adding/removing devices from the setup.
 - Support for PJON network mode, having devices on multiple buses with different bus ids.
 - Support for Linux and Windows. Master can now be run on the web server computer itself if needed.
