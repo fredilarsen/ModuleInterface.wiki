@@ -24,6 +24,7 @@ Some features currently on the drawing board:
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
+- Add eMail notification support
 
 ## Recently completed features
 
