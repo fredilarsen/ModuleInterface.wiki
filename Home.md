@@ -19,15 +19,16 @@ It also includes a whole working setup as an example:
 # Plans
 Some features currently on the drawing board:
 
-- Make the GenericModuleMasterHttp more dynamic by letting it pick up changes without having to be restarted.
-- Check that Linux compatibility also covers Raspberry PI.
+- Check that Linux compatibility also covers Raspberry PI (most likely it does).
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
-- Add eMail notification support
+- Add Linux/Windows program module that can run along the master to send eMail notifications and control devices that are controllable via the LAN
+- Add connection to other home automation systems
 
 ## Recently completed features
 
+- Made the GenericModuleMasterHttp (DUDP) more dynamic by letting it pick up changes to the module list without having to be restarted. This means that after adding a new module physically, it is activated by adding it to the module list setting in the database (can be exposed in the web page as well).
 - Added a collection of predefined metrics from master and modules to analyze/verify the data flow.
 - Added a list of examples, with descriptions.
 - Added a protocol description document.
