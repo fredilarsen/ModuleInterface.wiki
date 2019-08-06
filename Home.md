@@ -23,7 +23,7 @@ Some features currently on the drawing board:
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
-- Add Linux/Windows program module that can run along the master to send eMail notifications and control devices that are controllable via the LAN
+- Add Linux/Windows program module that can run along the master to send eMail notifications and control devices that are controllable via the LAN (Kasa smart switches, Shelly switches, etc)
 - Add connection to other home automation systems
 
 ## Recently completed features
