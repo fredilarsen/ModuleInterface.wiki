@@ -28,6 +28,7 @@ Some features currently on the drawing board:
 
 ## Recently completed features
 
+- Added presence broadcast to automatically re-establish network routes to allow modules to be moved from one router to another without restarting anything.
 - Made the GenericModuleMasterHttp (DUDP) more dynamic by letting it pick up changes to the module list without having to be restarted. This means that after adding a new module physically, it is activated by adding it to the module list setting in the database (can be exposed in the web page as well).
 - Added a collection of predefined metrics from master and modules to analyze/verify the data flow.
 - Added a list of examples, with descriptions.
