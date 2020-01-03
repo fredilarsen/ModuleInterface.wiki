@@ -6,6 +6,8 @@ The ModuleInterface library currently transfers:
 - Locally modified settings from modules to web server (reverse direction)
 - Event-triggered immediate measurement(s) between modules in addition to at regular intervals
 - Rough clock synchronization from web server to master to modules
+- (optional) Bidirectional transfer of online values (inputs and outputs) through MQTT. This allows control of external systems, and allows values from external systems to be easily stored for archival and plotting.
+- (optional) Bidirectional synchronization of settings through MQTT, meaning that modules, the web page and an external system connected through MQTT can be kept in sync. Changes in one of these three places will be transferred to the others, allowing external control of ModuleInterface systems while maintaining the full ModuleInterface functionality.
 
 It has a SQL database schema and php scripts to transfer values between database and modules and between database and a web page that uses JavaScript. All lined up to let a user create hardware modules and web pages for configuring and inspecting them.
 
@@ -23,11 +25,10 @@ Some features currently on the drawing board:
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
-- Add Linux/Windows program module that can run along the master to send eMail notifications and control devices that are controllable via the LAN (Kasa smart switches, Shelly switches, etc)
-- Add connection to other home automation systems
 
 ## Recently completed features
 
+- Added MQTT client functionality to the master so that ModuleInterface can be connected to other home automation systems, for mutual benefit. For example, devices like smart switches (Kasa, Shelly, etc) attached to Home Assistant or OpenHAB can be controlled from ModuleInterface modules or web pages. ModuleInterface can send e-mail or mobile phone notifications using plugins to the other systems (for example the PushBullet integration in Home Assistant). Or ModuleInterface modules can be controlled from Home Assistant or any other MQTT connected system. Settings are kept synchronized between modules, web pages and MQTT, so a change in one of these places will change the other two.
 - Added presence broadcast to automatically re-establish network routes to allow modules to be moved from one router to another without restarting anything.
 - Made the GenericModuleMasterHttp (DUDP) more dynamic by letting it pick up changes to the module list without having to be restarted. This means that after adding a new module physically, it is activated by adding it to the module list setting in the database (can be exposed in the web page as well).
 - Added a collection of predefined metrics from master and modules to analyze/verify the data flow.
