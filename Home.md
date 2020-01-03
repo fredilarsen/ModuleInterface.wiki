@@ -24,7 +24,7 @@ Some features currently on the drawing board:
 - Check that Linux compatibility also covers Raspberry PI (most likely it does).
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
-- Add support for InfluxDb (MIT license) as an alternative for storage of historical values.
+- Add support for InfluxDb (MIT license) as an alternative for storage of historical values (though the current MySQL/MariaDb database schema keeps hundreds of tags for several years stored using little space and giving responsive historical plots over short or long time spans).
 
 ## Recently completed features
 
