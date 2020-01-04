@@ -21,6 +21,7 @@ It also includes a whole working setup as an example:
 # Plans
 Some features currently on the drawing board:
 
+- Add MQTT event support to the MQTT connection, to make sure inputs to modules, outputs from modules and settings to and from modules can be flagged as events for more immediate transfer. This can be usable for light switches, motion detectors and so on where fast response is expected, instead of waiting for the next scheduled sync.
 - Check that Linux compatibility also covers Raspberry PI (most likely it does).
 - Create a multi-threaded master to be run more efficiently on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
