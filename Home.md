@@ -22,8 +22,10 @@ It also includes a whole working setup as an example:
 Some features currently on the drawing board:
 
 - Add MQTT event support to the MQTT connection, to make sure inputs to modules, outputs from modules and settings to and from modules can be flagged as events for more immediate transfer. This can be usable for light switches, motion detectors and so on where fast response is expected, instead of waiting for the next scheduled sync.
-- Check that Linux compatibility also covers Raspberry PI (most likely it does).
-- Create a multi-threaded master to be run more efficiently on multithreaded platforms.
+- Add support for values coming through MQTT to be archived in the database for use in the ModuleInterface web pages and plots. This will allow composite systems or external systems to be handled in the ModuleInterface web pages.
+- Add support for settings in the ModuleInterface database to be sent through MQTT, for allowing external systems to be configured in the ModuleInterface web pages.
+- Check that Linux compatibility also covers Raspberry PI (most likely it is covered by the Linux compatibility).
+- Create a multi-threaded master for better scalability on multithreaded platforms.
 - "Broadcast" events so that modules can subscribe to a topic instead of specific outputs from other modules.
 - Add support for InfluxDb (MIT license) as an alternative for storage of historical values (though the current MySQL/MariaDb database schema keeps hundreds of tags for several years stored using little space and giving responsive historical plots over short or long time spans).
 - Evaluate dynamic addressing schemes, see if identically flashed modules can be connected and be assigned unique and static ids/names when plugged in. This would help in commercial contexts, to create plug-and-play standard modules.
